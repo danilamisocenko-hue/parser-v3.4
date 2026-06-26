@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+dist-server/
+dist-electron/
+coverage/
+
+# Bundled browsers / release artifacts (heavy)
+ms-playwright/
+releases/
+
+# Secrets & environment
+.env*
+!.env.example
+
+# Database & runtime data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+shared/database.sqlite*
+
+# Logs & OS
+*.log
+.DS_Store
+
+# Backups / archives
+*.bak*
+*.tar.gz
+*.zip

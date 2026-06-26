@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+.git
+.github
+dist
+dist-server
+dist-electron
+releases
+installer-assets
+scripts
+*.bat
+*.exe
+*.blockmap
+.env
+database.sqlite
